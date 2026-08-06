@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+MiniLibriMix/
+clean_extracted_results/
+pretrained_models/
+.vscode/
